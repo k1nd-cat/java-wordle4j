@@ -113,7 +113,7 @@ public class WordleGame {
                     return false;
                 }
             } catch (InvalidWordException e) {
-                throw new WordleInternalException();
+                throw new WordleInternalException("Ошибка при подборе подсказки", e);
             }
         }
         return true;

@@ -45,6 +45,7 @@ public class Wordle {
                 if (input.isEmpty()) {
                     input = game.getHint();
                     System.out.println("Подсказка: " + input);
+                    continue;
                 }
 
                 log.println("Попытка: " + input);
@@ -80,7 +81,7 @@ public class Wordle {
         try {
             return new PrintWriter(Files.newBufferedWriter(Path.of("wordle.log"), StandardCharsets.UTF_8), true);
         } catch (IOException e) {
-            throw new LogFileException("Не удалось создать файл для логов");
+            throw new LogFileException("Не удалось создать файл для логов", e);
         }
     }
 

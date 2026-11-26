@@ -18,7 +18,7 @@ public class WordleDictionary {
 
     public WordleDictionary(List<String> words) {
         this.words = normalizeWords(words);
-        if (words.isEmpty())
+        if (this.words.isEmpty())
             throw new EmptyDictionaryException("Словарь не может быть пустым");
     }
 

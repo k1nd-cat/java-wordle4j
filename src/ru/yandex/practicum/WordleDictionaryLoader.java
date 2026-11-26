@@ -32,7 +32,7 @@ public class WordleDictionaryLoader {
                     lines.add(line.trim());
             }
         } catch (IOException exc) {
-            throw new DictionaryFileNotFoundException("Не удалось найти словарь " + path.toAbsolutePath());
+            throw new DictionaryFileNotFoundException("Не удалось найти словарь " + path.toAbsolutePath(), exc);
         }
 
         log.println("Прочитано " + lines.size() + " строк");
